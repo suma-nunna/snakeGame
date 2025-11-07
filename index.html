@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+        @layer utilities {
+            #gameCanvas {
+                @apply bg-gray-800 border-4 border-gray-700;
+                width: 400px;
+                height: 400px;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-gray-900 text-white flex items-center justify-center h-screen">
+    <div class="text-center">
+        <h3>Snake Game</h3>
+        <canvas id="gameCanvas"></canvas>
+    </div>
+    <script src="./snake.js"></script>
+</body>
+
+</html>
